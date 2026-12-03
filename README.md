@@ -4,8 +4,6 @@ Build untuk kontrak proyek akhir kami (`../README.md`): pelajaran latihan **SIBI
 
 **Unity 6000.6.0f1** · OpenXR · PICO Unity OpenXR SDK 1.4.1 (tertanam di `Packages/`) · XR Hands · URP · tanpa kontroler · **hanya PICO 4 dan PICO 4 Ultra**.
 
-> Kontrak (`../README.md`) masih menulis ASL dan Meta Quest 3. Proyek ini sekarang memakai SIBI dan PICO; perbarui kontrak (bagian 0, 3, 5, 8, 9) agar sesuai.
-
 ## Membuka proyek
 
 1. Unity Hub → **Add** → pilih folder `Isyarat` → buka dengan **6000.6.0f1** yang dipasang lewat Hub, dengan modul **Android Build Support + OpenJDK + Android SDK & NDK Tools**.

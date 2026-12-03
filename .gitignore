@@ -1,0 +1,32 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.apk
+*.aab
+.vs/
+.vscode/
+.idea/
+crashlytics-buildid.txt
+sysinfo.txt
+# Large GA3 files live in the team cloud folder, not in git
+/Assets/Isyarat/Models/*.ply
+/Assets/Isyarat/Models/*.spz
+/Assets/Isyarat/Models/*.sog
+# Never commit API keys
+*api_key*
+
+# Data percobaan yang diambil dari PICO (berisi data gerak tangan; jangan di-commit)
+/Diagnostics/
